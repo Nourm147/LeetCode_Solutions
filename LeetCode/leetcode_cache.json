@@ -1934,5 +1934,19 @@
             "Math",
             "Simulation"
         ]
+    },
+    "ugly-number-iii": {
+        "questionId": "1307",
+        "difficulty": "Medium",
+        "topics": [
+            "Math",
+            "Binary Search",
+            "Combinatorics",
+            "Number Theory",
+            "Least Common Multiple",
+            "Euclidean Algorithm",
+            "Greatest Common Divisor",
+            "Inclusion-Exclusion Principle"
+        ]
     }
 }

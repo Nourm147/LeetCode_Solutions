@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 208
+- **Total Problems:** 209
 - **Easy:** 66
-- **Medium:** 120
+- **Medium:** 121
 - **Hard:** 22
 
 ---
@@ -171,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0493-reverse-pairs/) | Hard |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [1352-maximum-profit-in-job-scheduling](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1352-maximum-profit-in-job-scheduling/) | Hard |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1486-find-the-distance-value-between-two-arrays/) | Easy |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2210-find-target-indices-after-sorting-array/) | Easy |
@@ -287,6 +288,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0062-unique-paths/) | Medium |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 
 ## Complete Knapsack
 | Problem Name | Difficulty |
@@ -444,6 +446,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
 | [3608-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3608-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -481,6 +484,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
 | [3608-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3608-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
@@ -559,6 +563,11 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0292-nim-game/) | Easy |
 
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
+
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -576,6 +585,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [3680-count-connected-components-in-lcm-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3680-count-connected-components-in-lcm-graph/) | Hard |
 
 ## Linked List
@@ -628,6 +638,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0650-2-keys-keyboard](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0650-2-keys-keyboard/) | Medium |
 | [0866-rectangle-overlap](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0866-rectangle-overlap/) | Easy |
 | [0909-stone-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0909-stone-game/) | Medium |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [1349-check-if-it-is-a-straight-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1349-check-if-it-is-a-straight-line/) | Easy |
 | [1477-product-of-the-last-k-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1477-product-of-the-last-k-numbers/) | Medium |
 | [1522-stone-game-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1522-stone-game-iii/) | Hard |
@@ -711,6 +722,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0204-count-primes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0204-count-primes/) | Medium |
+| [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [1585-the-kth-factor-of-n](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1585-the-kth-factor-of-n/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
