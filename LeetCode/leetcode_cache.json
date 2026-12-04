@@ -1948,5 +1948,13 @@
             "Greatest Common Divisor",
             "Inclusion-Exclusion Principle"
         ]
+    },
+    "first-matching-character-from-both-ends": {
+        "questionId": "4264",
+        "difficulty": "Easy",
+        "topics": [
+            "Two Pointers",
+            "String"
+        ]
     }
 }

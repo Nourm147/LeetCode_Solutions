@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 209
-- **Easy:** 66
+- **Total Problems:** 210
+- **Easy:** 67
 - **Medium:** 121
 - **Hard:** 22
 
@@ -938,6 +938,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3993-transform-binary-string-using-subsequence-sort](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3993-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4087-maximum-substrings-with-distinct-start/) | Medium |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4220-minimum-operations-to-sort-a-string/) | Medium |
+| [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
 
 ## Topological Sort
@@ -1018,6 +1019,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3347-distribute-elements-into-two-arrays-i/) | Easy |
 | [3993-transform-binary-string-using-subsequence-sort](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3993-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
 
 ## Union-Find
 | Problem Name | Difficulty |
