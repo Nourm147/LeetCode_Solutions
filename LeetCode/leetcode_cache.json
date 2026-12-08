@@ -1956,5 +1956,13 @@
             "Two Pointers",
             "String"
         ]
+    },
+    "minimum-average-difference": {
+        "questionId": "2342",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Prefix Sum"
+        ]
     }
 }

@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 210
+- **Total Problems:** 211
 - **Easy:** 67
-- **Medium:** 121
+- **Medium:** 122
 - **Hard:** 22
 
 ---
@@ -100,6 +100,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2210-find-target-indices-after-sorting-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2210-find-target-indices-after-sorting-array/) | Easy |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2212-removing-minimum-and-maximum-from-array/) | Medium |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
+| [2342-minimum-average-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2342-minimum-average-difference/) | Medium |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2418-minimum-sum-of-squared-difference/) | Medium |
 | [2478-longest-nice-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2478-longest-nice-subarray/) | Medium |
@@ -756,6 +757,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0831-largest-sum-of-averages](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0831-largest-sum-of-averages/) | Medium |
 | [1477-product-of-the-last-k-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1477-product-of-the-last-k-numbers/) | Medium |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1631-number-of-sub-arrays-with-odd-sum/) | Medium |
+| [2342-minimum-average-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2342-minimum-average-difference/) | Medium |
 | [2721-sum-of-distances](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2721-sum-of-distances/) | Medium |
 | [3262-find-polygon-with-the-largest-perimeter](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3262-find-polygon-with-the-largest-perimeter/) | Medium |
 | [3644-minimum-positive-sum-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3644-minimum-positive-sum-subarray/) | Easy |
