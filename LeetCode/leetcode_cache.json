@@ -1964,5 +1964,15 @@
             "Array",
             "Prefix Sum"
         ]
+    },
+    "match-substring-after-replacement": {
+        "questionId": "2393",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "String Matching"
+        ]
     }
 }

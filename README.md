@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 211
+- **Total Problems:** 212
 - **Easy:** 67
 - **Medium:** 122
-- **Hard:** 22
+- **Hard:** 23
 
 ---
 
@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
 | [2342-minimum-average-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2342-minimum-average-difference/) | Medium |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2418-minimum-sum-of-squared-difference/) | Medium |
 | [2478-longest-nice-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2478-longest-nice-subarray/) | Medium |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -535,6 +536,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1256-rank-transform-of-an-array/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2721-sum-of-distances](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2721-sum-of-distances/) | Medium |
 | [3163-subarrays-distinct-element-sum-of-squares-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3163-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -930,6 +932,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2361-calculate-digit-sum-of-a-string/) | Easy |
+| [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2496-count-days-spent-together](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2496-count-days-spent-together/) | Easy |
 | [2580-circular-sentence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2580-circular-sentence/) | Easy |
 | [3150-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3150-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
@@ -942,6 +945,11 @@ Collection of LeetCode questions to ace the coding interview!
 | [4220-minimum-operations-to-sort-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4220-minimum-operations-to-sort-a-string/) | Medium |
 | [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
+
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 
 ## Topological Sort
 | Problem Name | Difficulty |
