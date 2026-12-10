@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 212
+- **Total Problems:** 213
 - **Easy:** 67
-- **Medium:** 122
+- **Medium:** 123
 - **Hard:** 23
 
 ---
@@ -102,6 +102,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
 | [2342-minimum-average-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2342-minimum-average-difference/) | Medium |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2418-minimum-sum-of-squared-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2418-minimum-sum-of-squared-difference/) | Medium |
 | [2478-longest-nice-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2478-longest-nice-subarray/) | Medium |
@@ -536,6 +537,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1256-rank-transform-of-an-array/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
 | [2721-sum-of-distances](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2721-sum-of-distances/) | Medium |
@@ -834,6 +836,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1386-shift-2d-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1386-shift-2d-grid/) | Easy |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2361-calculate-digit-sum-of-a-string/) | Easy |
+| [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3347-distribute-elements-into-two-arrays-i/) | Easy |
 | [3625-stone-removal-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3625-stone-removal-game/) | Easy |
 | [3811-reverse-degree-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3811-reverse-degree-of-a-string/) | Easy |

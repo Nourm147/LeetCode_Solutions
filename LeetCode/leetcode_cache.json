@@ -1974,5 +1974,14 @@
             "String",
             "String Matching"
         ]
+    },
+    "replace-elements-in-an-array": {
+        "questionId": "2388",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "Simulation"
+        ]
     }
 }
