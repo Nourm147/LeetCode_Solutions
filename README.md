@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 213
-- **Easy:** 67
+- **Total Problems:** 214
+- **Easy:** 68
 - **Medium:** 123
 - **Hard:** 23
 
@@ -202,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0110-balanced-binary-tree/) | Easy |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0144-binary-tree-preorder-traversal/) | Easy |
@@ -260,6 +261,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0112-path-sum/) | Easy |
 | [0133-clone-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0207-course-schedule/) | Medium |
@@ -330,6 +332,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0098-validate-binary-search-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0098-validate-binary-search-tree/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0110-balanced-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0110-balanced-binary-tree/) | Easy |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0133-clone-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0133-clone-graph/) | Medium |
@@ -982,6 +985,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
 | [0110-balanced-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0110-balanced-binary-tree/) | Easy |
+| [0111-minimum-depth-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0112-path-sum/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0144-binary-tree-preorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0144-binary-tree-preorder-traversal/) | Easy |

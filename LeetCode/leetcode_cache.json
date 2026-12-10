@@ -1983,5 +1983,15 @@
             "Hash Table",
             "Simulation"
         ]
+    },
+    "minimum-depth-of-binary-tree": {
+        "questionId": "0111",
+        "difficulty": "Easy",
+        "topics": [
+            "Tree",
+            "Depth-First Search",
+            "Breadth-First Search",
+            "Binary Tree"
+        ]
     }
 }
