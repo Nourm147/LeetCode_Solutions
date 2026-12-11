@@ -2001,5 +2001,14 @@
             "Two Pointers",
             "String"
         ]
+    },
+    "jump-game-ii": {
+        "questionId": "0045",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Dynamic Programming",
+            "Greedy"
+        ]
     }
 }

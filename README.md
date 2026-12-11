@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 215
+- **Total Problems:** 216
 - **Easy:** 68
-- **Medium:** 124
+- **Medium:** 125
 - **Hard:** 23
 
 ---
@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0036-valid-sudoku/) | Medium |
+| [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0051-n-queens/) | Hard |
@@ -398,6 +399,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0005-longest-palindromic-substring](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0032-longest-valid-parentheses/) | Hard |
+| [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
 | [0053-maximum-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0062-unique-paths/) | Medium |
@@ -500,6 +502,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0011-container-with-most-water/) | Medium |
+| [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0055-jump-game/) | Medium |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0957-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
