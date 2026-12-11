@@ -1,26 +1,21 @@
 class Solution {
 public:
 
-    long long getMin(int ind, vector<int>& nums, vector<long long>& dp){
-        if(ind >= nums.size())
-            return INT_MAX;
-        if(ind == nums.size() - 1)
-            return 0;
-        
-        if(~dp[ind])
-            return dp[ind];
-
-        long long ans = INT_MAX;
-        for(int i = ind + 1; i <= ind + nums[ind]; i++)
+    int jump(vector<int>& nums) {
+        for(int i = 1; i < nums.size(); i++)
         {
-            ans = min(getMin(i, nums, dp) + 1, ans);
+            nums[i] = max(nums[i] + i, nums[i-1]);
         }
 
-        return dp[ind] = ans;
-    }
+        int ind = 0;
+        int ans = 0;
 
-    int jump(vector<int>& nums) {
-        vector<long long> dp(nums.size(), - 1);
-        return getMin(0, nums, dp);
+        while(ind < nums.size() - 1)
+        {
+            ans++;
+            ind = nums[ind];
+        }
+
+        return ans;
     }
 };
