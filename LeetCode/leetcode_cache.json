@@ -1993,5 +1993,13 @@
             "Breadth-First Search",
             "Binary Tree"
         ]
+    },
+    "subsequence-after-one-replacement": {
+        "questionId": "4346",
+        "difficulty": "Medium",
+        "topics": [
+            "Two Pointers",
+            "String"
+        ]
     }
 }

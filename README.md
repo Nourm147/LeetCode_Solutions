@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 214
+- **Total Problems:** 215
 - **Easy:** 68
-- **Medium:** 123
+- **Medium:** 124
 - **Hard:** 23
 
 ---
@@ -951,6 +951,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4220-minimum-operations-to-sort-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4220-minimum-operations-to-sort-a-string/) | Medium |
 | [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
+| [4346-subsequence-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4346-subsequence-after-one-replacement/) | Medium |
 
 ## String Matching
 | Problem Name | Difficulty |
@@ -1037,6 +1038,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3993-transform-binary-string-using-subsequence-sort](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3993-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
+| [4346-subsequence-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4346-subsequence-after-one-replacement/) | Medium |
 
 ## Union-Find
 | Problem Name | Difficulty |
