@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 216
+- **Total Problems:** 217
 - **Easy:** 68
 - **Medium:** 125
-- **Hard:** 23
+- **Hard:** 24
 
 ---
 
@@ -37,6 +37,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0027-remove-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0033-search-in-rotated-sorted-array/) | Medium |
 | [0036-valid-sudoku](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0036-valid-sudoku/) | Medium |
+| [0041-first-missing-positive](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0041-first-missing-positive/) | Hard |
 | [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
 | [0046-permutations](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0046-permutations/) | Medium |
 | [0048-rotate-image](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0048-rotate-image/) | Medium |
@@ -532,6 +533,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0013-roman-to-integer](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0036-valid-sudoku](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0036-valid-sudoku/) | Medium |
+| [0041-first-missing-positive](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0041-first-missing-positive/) | Hard |
 | [0076-minimum-window-substring](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |

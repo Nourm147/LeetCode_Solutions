@@ -2010,5 +2010,13 @@
             "Dynamic Programming",
             "Greedy"
         ]
+    },
+    "first-missing-positive": {
+        "questionId": "0041",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Hash Table"
+        ]
     }
 }
