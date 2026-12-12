@@ -2018,5 +2018,15 @@
             "Array",
             "Hash Table"
         ]
+    },
+    "maximum-product-of-three-elements-after-one-replacement": {
+        "questionId": "4101",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Math",
+            "Greedy",
+            "Sorting"
+        ]
     }
 }

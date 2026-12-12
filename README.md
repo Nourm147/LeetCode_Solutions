@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 217
+- **Total Problems:** 218
 - **Easy:** 68
-- **Medium:** 125
+- **Medium:** 126
 - **Hard:** 24
 
 ---
@@ -134,6 +134,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4078-maximum-alternating-sum-of-squares/) | Medium |
 | [4080-smallest-missing-multiple-of-k](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4080-smallest-missing-multiple-of-k/) | Easy |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4101-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4107-find-missing-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4107-find-missing-elements/) | Easy |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4116-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
@@ -517,6 +518,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3993-transform-binary-string-using-subsequence-sort](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3993-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4078-maximum-alternating-sum-of-squares/) | Medium |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4084-maximize-sum-of-squares-of-digits/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4101-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4348-maximum-total-sum-of-k-selected-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4348-maximum-total-sum-of-k-selected-elements/) | Medium |
 
 ## Hash Function
@@ -671,6 +673,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3918-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3995-gcd-of-odd-and-even-sums](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3995-gcd-of-odd-and-even-sums/) | Easy |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4084-maximize-sum-of-squares-of-digits/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4101-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4116-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -890,6 +893,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3812-smallest-palindromic-rearrangement-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3812-smallest-palindromic-rearrangement-i/) | Medium |
 | [3859-maximum-product-of-two-digits](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3859-maximum-product-of-two-digits/) | Easy |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4078-maximum-alternating-sum-of-squares/) | Medium |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4101-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4107-find-missing-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4107-find-missing-elements/) | Easy |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
