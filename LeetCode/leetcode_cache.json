@@ -2028,5 +2028,12 @@
             "Greedy",
             "Sorting"
         ]
+    },
+    "replace-all-digits-with-characters": {
+        "questionId": "1954",
+        "difficulty": "Easy",
+        "topics": [
+            "String"
+        ]
     }
 }

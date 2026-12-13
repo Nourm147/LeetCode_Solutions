@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 218
-- **Easy:** 68
+- **Total Problems:** 219
+- **Easy:** 69
 - **Medium:** 126
 - **Hard:** 24
 
@@ -943,6 +943,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1208-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1250-longest-common-subsequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1250-longest-common-subsequence/) | Medium |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1737-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1954-replace-all-digits-with-characters](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1954-replace-all-digits-with-characters/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
