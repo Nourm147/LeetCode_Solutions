@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 219
+- **Total Problems:** 220
 - **Easy:** 69
 - **Medium:** 126
-- **Hard:** 24
+- **Hard:** 25
 
 ---
 
@@ -98,6 +98,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2210-find-target-indices-after-sorting-array/) | Easy |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2212-removing-minimum-and-maximum-from-array/) | Medium |
@@ -433,6 +434,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1669-minimum-cost-to-cut-a-stick/) | Hard |
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3562-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -691,6 +693,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0772-construct-quad-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0772-construct-quad-tree/) | Medium |
 | [1386-shift-2d-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1386-shift-2d-grid/) | Easy |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |
 

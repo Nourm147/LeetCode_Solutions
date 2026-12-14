@@ -2035,5 +2035,14 @@
         "topics": [
             "String"
         ]
+    },
+    "count-fertile-pyramids-in-a-land": {
+        "questionId": "2193",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Dynamic Programming",
+            "Matrix"
+        ]
     }
 }
