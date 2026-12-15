@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 220
+- **Total Problems:** 221
 - **Easy:** 69
-- **Medium:** 126
+- **Medium:** 127
 - **Hard:** 25
 
 ---
@@ -97,6 +97,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
@@ -278,6 +279,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0871-keys-and-rooms](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0871-keys-and-rooms/) | Medium |
 | [1005-univalued-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1005-univalued-binary-tree/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2493-reverse-odd-levels-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2493-reverse-odd-levels-of-binary-tree/) | Medium |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2582-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -355,6 +357,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0975-range-sum-of-bst](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0975-range-sum-of-bst/) | Easy |
 | [1005-univalued-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1005-univalued-binary-tree/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2347-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2493-reverse-odd-levels-of-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2493-reverse-odd-levels-of-binary-tree/) | Medium |
@@ -693,6 +696,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0772-construct-quad-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0772-construct-quad-tree/) | Medium |
 | [1386-shift-2d-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1386-shift-2d-grid/) | Easy |
+| [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |

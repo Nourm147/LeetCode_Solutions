@@ -2044,5 +2044,15 @@
             "Dynamic Programming",
             "Matrix"
         ]
+    },
+    "find-all-groups-of-farmland": {
+        "questionId": "2103",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Depth-First Search",
+            "Breadth-First Search",
+            "Matrix"
+        ]
     }
 }
