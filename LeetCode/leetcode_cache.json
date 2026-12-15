@@ -2054,5 +2054,13 @@
             "Breadth-First Search",
             "Matrix"
         ]
+    },
+    "search-insert-position": {
+        "questionId": "0035",
+        "difficulty": "Easy",
+        "topics": [
+            "Array",
+            "Binary Search"
+        ]
     }
 }

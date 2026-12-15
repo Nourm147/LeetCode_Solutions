@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 221
-- **Easy:** 69
+- **Total Problems:** 222
+- **Easy:** 70
 - **Medium:** 127
 - **Hard:** 25
 
@@ -36,6 +36,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0027-remove-element/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0033-search-in-rotated-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0035-search-insert-position/) | Easy |
 | [0036-valid-sudoku](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0041-first-missing-positive/) | Hard |
 | [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
@@ -173,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0033-search-in-rotated-sorted-array/) | Medium |
+| [0035-search-insert-position](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0069-sqrtx/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0240-search-a-2d-matrix-ii/) | Medium |
