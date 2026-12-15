@@ -2062,5 +2062,15 @@
             "Array",
             "Binary Search"
         ]
+    },
+    "sum-of-left-leaves": {
+        "questionId": "0404",
+        "difficulty": "Easy",
+        "topics": [
+            "Tree",
+            "Depth-First Search",
+            "Breadth-First Search",
+            "Binary Tree"
+        ]
     }
 }

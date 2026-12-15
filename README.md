@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 222
-- **Easy:** 70
+- **Total Problems:** 223
+- **Easy:** 71
 - **Medium:** 127
 - **Hard:** 25
 
@@ -217,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0173-binary-search-tree-iterator](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0257-binary-tree-paths/) | Easy |
+| [0404-sum-of-left-leaves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0563-binary-tree-tilt/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0654-maximum-binary-tree/) | Medium |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
@@ -275,6 +276,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0226-invert-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0279-perfect-squares/) | Medium |
 | [0322-coin-change](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0322-coin-change/) | Medium |
+| [0404-sum-of-left-leaves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
 | [0764-n-ary-tree-level-order-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0764-n-ary-tree-level-order-traversal/) | Medium |
@@ -349,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0257-binary-tree-paths/) | Easy |
+| [0404-sum-of-left-leaves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0563-binary-tree-tilt](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0563-binary-tree-tilt/) | Easy |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
@@ -1013,6 +1016,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0173-binary-search-tree-iterator](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0173-binary-search-tree-iterator/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0257-binary-tree-paths/) | Easy |
+| [0404-sum-of-left-leaves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0563-binary-tree-tilt](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0563-binary-tree-tilt/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0654-maximum-binary-tree/) | Medium |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
