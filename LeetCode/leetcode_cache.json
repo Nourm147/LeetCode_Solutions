@@ -2072,5 +2072,14 @@
             "Breadth-First Search",
             "Binary Tree"
         ]
+    },
+    "sum-root-to-leaf-numbers": {
+        "questionId": "0129",
+        "difficulty": "Medium",
+        "topics": [
+            "Tree",
+            "Depth-First Search",
+            "Binary Tree"
+        ]
     }
 }
