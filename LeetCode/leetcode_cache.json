@@ -2081,5 +2081,14 @@
             "Depth-First Search",
             "Binary Tree"
         ]
+    },
+    "asteroid-collision": {
+        "questionId": "0735",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Stack",
+            "Simulation"
+        ]
     }
 }
