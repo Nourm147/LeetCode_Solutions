@@ -2098,5 +2098,13 @@
             "Array",
             "Enumeration"
         ]
+    },
+    "candy": {
+        "questionId": "0135",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Greedy"
+        ]
     }
 }

@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 226
+- **Total Problems:** 227
 - **Easy:** 71
 - **Medium:** 130
-- **Hard:** 25
+- **Hard:** 26
 
 ---
 
@@ -53,6 +53,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0128-longest-consecutive-sequence/) | Medium |
+| [0135-candy](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0135-candy/) | Hard |
 | [0136-single-number](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0137-single-number-ii/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
@@ -521,6 +522,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0011-container-with-most-water](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0011-container-with-most-water/) | Medium |
 | [0045-jump-game-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0045-jump-game-ii/) | Medium |
 | [0055-jump-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0055-jump-game/) | Medium |
+| [0135-candy](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0135-candy/) | Hard |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0957-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
