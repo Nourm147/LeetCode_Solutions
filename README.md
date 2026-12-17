@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 225
+- **Total Problems:** 226
 - **Easy:** 71
-- **Medium:** 129
+- **Medium:** 130
 - **Hard:** 25
 
 ---
@@ -144,6 +144,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4230-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4284-smallest-stable-index-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4284-smallest-stable-index-i/) | Easy |
 | [4285-smallest-stable-index-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4285-smallest-stable-index-ii/) | Medium |
@@ -464,6 +465,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2844-sum-of-squares-of-special-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2844-sum-of-squares-of-special-elements/) | Easy |
 | [3626-smallest-divisible-digit-product-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3626-smallest-divisible-digit-product-i/) | Easy |
 | [3799-unique-3-digit-even-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3799-unique-3-digit-even-numbers/) | Easy |
+| [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4230-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 
 ## Euclidean Algorithm
 | Problem Name | Difficulty |

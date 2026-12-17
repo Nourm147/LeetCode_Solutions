@@ -2090,5 +2090,13 @@
             "Stack",
             "Simulation"
         ]
+    },
+    "longest-arithmetic-sequence-after-changing-at-most-one-element": {
+        "questionId": "4230",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Enumeration"
+        ]
     }
 }
