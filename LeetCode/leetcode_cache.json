@@ -2115,5 +2115,15 @@
             "Sorting",
             "Quicksort"
         ]
+    },
+    "largest-rectangle-in-histogram": {
+        "questionId": "0084",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Stack",
+            "Monotonic Stack",
+            "Range Minimum/Maximum Query"
+        ]
     }
 }
