@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 227
+- **Total Problems:** 228
 - **Easy:** 71
-- **Medium:** 130
+- **Medium:** 131
 - **Hard:** 26
 
 ---
@@ -45,6 +45,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0051-n-queens](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0051-n-queens/) | Hard |
 | [0053-maximum-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0053-maximum-subarray/) | Medium |
 | [0055-jump-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0055-jump-game/) | Medium |
+| [0056-merge-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0056-merge-intervals/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0064-minimum-path-sum/) | Medium |
 | [0075-sort-colors](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0075-sort-colors/) | Medium |
@@ -825,6 +826,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0056-merge-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0075-sort-colors/) | Medium |
 
 ## Recursion
@@ -893,6 +895,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0015-3sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0016-3sum-closest/) | Medium |
 | [0018-4sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0018-4sum/) | Medium |
+| [0056-merge-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0075-sort-colors/) | Medium |
 | [0274-h-index](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0274-h-index/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0295-find-median-from-data-stream/) | Hard |

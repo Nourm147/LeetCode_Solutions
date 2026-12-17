@@ -2106,5 +2106,14 @@
             "Array",
             "Greedy"
         ]
+    },
+    "merge-intervals": {
+        "questionId": "0056",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Sorting",
+            "Quicksort"
+        ]
     }
 }
