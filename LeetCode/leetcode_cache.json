@@ -2125,5 +2125,13 @@
             "Monotonic Stack",
             "Range Minimum/Maximum Query"
         ]
+    },
+    "powx-n": {
+        "questionId": "0050",
+        "difficulty": "Medium",
+        "topics": [
+            "Math",
+            "Recursion"
+        ]
     }
 }

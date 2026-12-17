@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 229
+- **Total Problems:** 230
 - **Easy:** 71
-- **Medium:** 131
+- **Medium:** 132
 - **Hard:** 27
 
 ---
@@ -655,6 +655,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0012-integer-to-roman](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0048-rotate-image/) | Medium |
+| [0050-powx-n](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0050-powx-n/) | Medium |
 | [0060-permutation-sequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0060-permutation-sequence/) | Hard |
 | [0062-unique-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0062-unique-paths/) | Medium |
 | [0069-sqrtx](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0069-sqrtx/) | Easy |
@@ -842,6 +843,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0002-add-two-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0024-swap-nodes-in-pairs/) | Medium |
+| [0050-powx-n](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0050-powx-n/) | Medium |
 | [0060-permutation-sequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0060-permutation-sequence/) | Hard |
 | [0486-predict-the-winner](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0486-predict-the-winner/) | Medium |
 | [3799-unique-3-digit-even-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3799-unique-3-digit-even-numbers/) | Easy |
