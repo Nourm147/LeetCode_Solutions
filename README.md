@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 230
+- **Total Problems:** 231
 - **Easy:** 71
 - **Medium:** 132
-- **Hard:** 27
+- **Hard:** 28
 
 ---
 
@@ -133,6 +133,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3644-minimum-positive-sum-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3644-minimum-positive-sum-subarray/) | Easy |
 | [3680-count-connected-components-in-lcm-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3680-count-connected-components-in-lcm-graph/) | Hard |
 | [3705-find-the-largest-almost-missing-integer](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3705-find-the-largest-almost-missing-integer/) | Easy |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3799-unique-3-digit-even-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3799-unique-3-digit-even-numbers/) | Easy |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3824-number-of-unique-xor-triplets-i/) | Medium |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
@@ -454,6 +455,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3562-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3608-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3608-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
@@ -621,6 +623,11 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [3680-count-connected-components-in-lcm-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3680-count-connected-components-in-lcm-graph/) | Hard |
+
+## Li Chao Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 
 ## Linked List
 | Problem Name | Difficulty |
@@ -799,6 +806,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2721-sum-of-distances](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2721-sum-of-distances/) | Medium |
 | [3262-find-polygon-with-the-largest-perimeter](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3262-find-polygon-with-the-largest-perimeter/) | Medium |
 | [3644-minimum-positive-sum-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3644-minimum-positive-sum-subarray/) | Easy |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
 | [4284-smallest-stable-index-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4284-smallest-stable-index-i/) | Easy |
 | [4285-smallest-stable-index-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4285-smallest-stable-index-ii/) | Medium |

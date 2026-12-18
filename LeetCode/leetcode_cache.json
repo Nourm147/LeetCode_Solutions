@@ -2133,5 +2133,15 @@
             "Math",
             "Recursion"
         ]
+    },
+    "minimum-cost-to-divide-array-into-subarrays": {
+        "questionId": "3765",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Dynamic Programming",
+            "Prefix Sum",
+            "Li Chao Tree"
+        ]
     }
 }
