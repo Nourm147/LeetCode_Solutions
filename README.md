@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 232
-- **Easy:** 72
+- **Total Problems:** 233
+- **Easy:** 73
 - **Medium:** 132
 - **Hard:** 28
 
@@ -60,6 +60,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0137-single-number-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0137-single-number-ii/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0152-maximum-product-subarray/) | Medium |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
 | [0198-house-robber](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0198-house-robber/) | Medium |
 | [0204-count-primes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0204-count-primes/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0209-minimum-size-subarray-sum/) | Medium |
@@ -253,6 +254,11 @@ Collection of LeetCode questions to ace the coding interview!
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4033-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |
 
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
+
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -323,6 +329,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
 
 ## Counting Sort
@@ -405,6 +412,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0240-search-a-2d-matrix-ii/) | Medium |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0493-reverse-pairs/) | Hard |
@@ -564,6 +572,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0128-longest-consecutive-sequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0128-longest-consecutive-sequence/) | Medium |
 | [0133-clone-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0133-clone-graph/) | Medium |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
 | [0454-4sum-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0454-4sum-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0523-continuous-subarray-sum/) | Medium |
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
@@ -915,6 +924,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0018-4sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0018-4sum/) | Medium |
 | [0056-merge-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0075-sort-colors/) | Medium |
+| [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
 | [0274-h-index](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0274-h-index/) | Medium |
 | [0295-find-median-from-data-stream](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0295-find-median-from-data-stream/) | Hard |
 | [0941-sort-array-by-parity](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0941-sort-array-by-parity/) | Easy |

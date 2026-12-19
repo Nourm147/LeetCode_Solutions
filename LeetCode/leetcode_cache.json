@@ -2152,5 +2152,17 @@
             "Two Pointers",
             "String"
         ]
+    },
+    "majority-element": {
+        "questionId": "0169",
+        "difficulty": "Easy",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "Divide and Conquer",
+            "Sorting",
+            "Counting",
+            "Boyer\u2013Moore Majority Vote Algorithm"
+        ]
     }
 }
