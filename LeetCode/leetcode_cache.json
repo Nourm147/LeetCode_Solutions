@@ -2143,5 +2143,14 @@
             "Prefix Sum",
             "Li Chao Tree"
         ]
+    },
+    "check-if-string-is-a-prefix-of-array": {
+        "questionId": "2093",
+        "difficulty": "Easy",
+        "topics": [
+            "Array",
+            "Two Pointers",
+            "String"
+        ]
     }
 }

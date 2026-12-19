@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 231
-- **Easy:** 71
+- **Total Problems:** 232
+- **Easy:** 72
 - **Medium:** 132
 - **Hard:** 28
 
@@ -101,6 +101,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1669-minimum-cost-to-cut-a-stick/) | Hard |
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
@@ -986,6 +987,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1250-longest-common-subsequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1250-longest-common-subsequence/) | Medium |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1737-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1954-replace-all-digits-with-characters](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1954-replace-all-digits-with-characters/) | Easy |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -1085,6 +1087,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0295-find-median-from-data-stream](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0295-find-median-from-data-stream/) | Hard |
 | [0941-sort-array-by-parity](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0941-sort-array-by-parity/) | Easy |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1486-find-the-distance-value-between-two-arrays/) | Easy |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
 | [3170-find-indices-with-index-and-value-difference-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3170-find-indices-with-index-and-value-difference-ii/) | Medium |
