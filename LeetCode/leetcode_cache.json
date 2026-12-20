@@ -2164,5 +2164,14 @@
             "Counting",
             "Boyer\u2013Moore Majority Vote Algorithm"
         ]
+    },
+    "sum-of-subarray-ranges": {
+        "questionId": "2227",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Stack",
+            "Monotonic Stack"
+        ]
     }
 }

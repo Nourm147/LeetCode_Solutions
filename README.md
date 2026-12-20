@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 233
+- **Total Problems:** 234
 - **Easy:** 73
-- **Medium:** 132
+- **Medium:** 133
 - **Hard:** 28
 
 ---
@@ -110,6 +110,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2210-find-target-indices-after-sorting-array/) | Easy |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2212-removing-minimum-and-maximum-from-array/) | Medium |
+| [2227-sum-of-subarray-ranges](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2227-sum-of-subarray-ranges/) | Medium |
 | [2265-partition-array-according-to-given-pivot](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2265-partition-array-according-to-given-pivot/) | Medium |
 | [2342-minimum-average-difference](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2342-minimum-average-difference/) | Medium |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
@@ -763,6 +764,7 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0084-largest-rectangle-in-histogram/) | Hard |
 | [0654-maximum-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0654-maximum-binary-tree/) | Medium |
+| [2227-sum-of-subarray-ranges](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2227-sum-of-subarray-ranges/) | Medium |
 
 ## Newton's Method
 | Problem Name | Difficulty |
@@ -970,6 +972,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1208-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1737-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
+| [2227-sum-of-subarray-ranges](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2227-sum-of-subarray-ranges/) | Medium |
 
 ## String
 | Problem Name | Difficulty |
