@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 235
+- **Total Problems:** 236
 - **Easy:** 73
 - **Medium:** 134
-- **Hard:** 28
+- **Hard:** 29
 
 ---
 
@@ -462,6 +462,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1669-minimum-cost-to-cut-a-stick/) | Hard |
 | [1952-minimum-sideway-jumps](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1952-minimum-sideway-jumps/) | Medium |
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2184-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
@@ -1011,6 +1012,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2184-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2361-calculate-digit-sum-of-a-string/) | Easy |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |

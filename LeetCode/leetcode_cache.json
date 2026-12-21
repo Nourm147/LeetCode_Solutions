@@ -2183,5 +2183,13 @@
             "Brainteaser",
             "Probability and Statistics"
         ]
+    },
+    "check-if-an-original-string-exists-given-two-encoded-strings": {
+        "questionId": "2184",
+        "difficulty": "Hard",
+        "topics": [
+            "String",
+            "Dynamic Programming"
+        ]
     }
 }
