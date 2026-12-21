@@ -2173,5 +2173,15 @@
             "Stack",
             "Monotonic Stack"
         ]
+    },
+    "airplane-seat-assignment-probability": {
+        "questionId": "1362",
+        "difficulty": "Medium",
+        "topics": [
+            "Math",
+            "Dynamic Programming",
+            "Brainteaser",
+            "Probability and Statistics"
+        ]
     }
 }

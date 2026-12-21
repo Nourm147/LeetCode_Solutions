@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 234
+- **Total Problems:** 235
 - **Easy:** 73
-- **Medium:** 133
+- **Medium:** 134
 - **Hard:** 28
 
 ---
@@ -278,6 +278,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0292-nim-game/) | Easy |
+| [1362-airplane-seat-assignment-probability](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1362-airplane-seat-assignment-probability/) | Medium |
 
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -455,6 +456,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1170-shortest-common-supersequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1170-shortest-common-supersequence/) | Hard |
 | [1250-longest-common-subsequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1250-longest-common-subsequence/) | Medium |
 | [1352-maximum-profit-in-job-scheduling](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1352-maximum-profit-in-job-scheduling/) | Hard |
+| [1362-airplane-seat-assignment-probability](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1362-airplane-seat-assignment-probability/) | Medium |
 | [1522-stone-game-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1522-stone-game-iii/) | Hard |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1631-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1669-minimum-cost-to-cut-a-stick](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1669-minimum-cost-to-cut-a-stick/) | Hard |
@@ -693,6 +695,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0909-stone-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0909-stone-game/) | Medium |
 | [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
 | [1349-check-if-it-is-a-straight-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1349-check-if-it-is-a-straight-line/) | Easy |
+| [1362-airplane-seat-assignment-probability](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1362-airplane-seat-assignment-probability/) | Medium |
 | [1477-product-of-the-last-k-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1477-product-of-the-last-k-numbers/) | Medium |
 | [1522-stone-game-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/1522-stone-game-iii/) | Hard |
 | [1585-the-kth-factor-of-n](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1585-the-kth-factor-of-n/) | Medium |
@@ -840,6 +843,11 @@ Collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0204-count-primes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0204-count-primes/) | Medium |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
+
+## Probability and Statistics
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1362-airplane-seat-assignment-probability](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1362-airplane-seat-assignment-probability/) | Medium |
 
 ## Queue
 | Problem Name | Difficulty |
