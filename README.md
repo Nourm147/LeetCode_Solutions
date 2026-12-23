@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 237
-- **Easy:** 73
+- **Total Problems:** 238
+- **Easy:** 74
 - **Medium:** 134
 - **Hard:** 30
 
@@ -684,6 +684,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0070-climbing-stairs/) | Easy |
 | [0149-max-points-on-a-line](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0149-max-points-on-a-line/) | Hard |
+| [0168-excel-sheet-column-title](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0204-count-primes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0204-count-primes/) | Medium |
 | [0279-perfect-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0279-perfect-squares/) | Medium |
 | [0292-nim-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0292-nim-game/) | Easy |
@@ -1002,6 +1003,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0058-length-of-last-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0072-edit-distance/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0076-minimum-window-substring/) | Hard |
+| [0168-excel-sheet-column-title](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0168-excel-sheet-column-title/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0257-binary-tree-paths/) | Easy |
 | [0886-score-of-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0886-score-of-parentheses/) | Medium |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0957-minimum-add-to-make-parentheses-valid/) | Medium |
