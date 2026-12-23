@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 236
+- **Total Problems:** 237
 - **Easy:** 73
 - **Medium:** 134
-- **Hard:** 29
+- **Hard:** 30
 
 ---
 
@@ -464,6 +464,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2184-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
+| [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2349-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3562-maximum-score-of-non-overlapping-intervals/) | Hard |
@@ -582,6 +583,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1256-rank-transform-of-an-array/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |
 | [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2609-distinct-prime-factors-of-product-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2609-distinct-prime-factors-of-product-of-array/) | Medium |
@@ -1014,6 +1016,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2184-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2361-calculate-digit-sum-of-a-string/) | Easy |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
 | [2496-count-days-spent-together](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2496-count-days-spent-together/) | Easy |
