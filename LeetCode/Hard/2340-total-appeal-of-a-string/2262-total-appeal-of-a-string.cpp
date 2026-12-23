@@ -2,16 +2,13 @@ class Solution {
 public:
     long long appealSum(string s) {
         long long sum = 0;
-        map<char, int> mp;
+        vector<int> fr(26, -1);
 
         for(int i = 0; i < s.size(); i++)
         {
             char c = s[i];
-            if(mp.find(c) == mp.end())
-                sum += (1 + i) * (s.size() - i);
-            else
-                sum += (i - mp[c]) * (s.size() - i);
-            mp[c] = i;
+            sum += (i - fr[c - 'a']) * (s.size() - i);
+            fr[c - 'a'] = i;
         }
 
         return sum;
