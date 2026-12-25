@@ -2208,5 +2208,15 @@
             "Math",
             "String"
         ]
+    },
+    "bulb-switcher-ii": {
+        "questionId": "0672",
+        "difficulty": "Medium",
+        "topics": [
+            "Math",
+            "Bit Manipulation",
+            "Depth-First Search",
+            "Breadth-First Search"
+        ]
     }
 }

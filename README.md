@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 238
+- **Total Problems:** 239
 - **Easy:** 74
-- **Medium:** 134
+- **Medium:** 135
 - **Hard:** 30
 
 ---
@@ -249,6 +249,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0137-single-number-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0137-single-number-ii/) | Medium |
 | [0201-bitwise-and-of-numbers-range](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0201-bitwise-and-of-numbers-range/) | Medium |
 | [0477-total-hamming-distance](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0477-total-hamming-distance/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0672-bulb-switcher-ii/) | Medium |
 | [2478-longest-nice-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2478-longest-nice-subarray/) | Medium |
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3824-number-of-unique-xor-triplets-i/) | Medium |
@@ -295,6 +296,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0404-sum-of-left-leaves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0404-sum-of-left-leaves/) | Easy |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0764-n-ary-tree-level-order-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0764-n-ary-tree-level-order-traversal/) | Medium |
 | [0871-keys-and-rooms](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0871-keys-and-rooms/) | Medium |
 | [1005-univalued-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1005-univalued-binary-tree/) | Easy |
@@ -373,6 +375,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0563-binary-tree-tilt](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0563-binary-tree-tilt/) | Easy |
 | [0655-print-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0655-print-binary-tree/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0775-n-ary-tree-preorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0775-n-ary-tree-preorder-traversal/) | Easy |
 | [0776-n-ary-tree-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0776-n-ary-tree-postorder-traversal/) | Easy |
 | [0832-binary-tree-pruning](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0832-binary-tree-pruning/) | Medium |
@@ -695,6 +698,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0507-perfect-number](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0507-perfect-number/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0523-continuous-subarray-sum/) | Medium |
 | [0650-2-keys-keyboard](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0650-2-keys-keyboard/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0866-rectangle-overlap](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0866-rectangle-overlap/) | Easy |
 | [0909-stone-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0909-stone-game/) | Medium |
 | [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
