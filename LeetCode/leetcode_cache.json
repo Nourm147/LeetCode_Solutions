@@ -2233,5 +2233,14 @@
         "questionId": "4437",
         "difficulty": "Medium",
         "topics": []
+    },
+    "implement-queue-using-stacks": {
+        "questionId": "0232",
+        "difficulty": "Easy",
+        "topics": [
+            "Stack",
+            "Design",
+            "Queue"
+        ]
     }
 }

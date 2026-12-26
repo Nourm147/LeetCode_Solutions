@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 241
-- **Easy:** 75
+- **Total Problems:** 242
+- **Easy:** 76
 - **Medium:** 136
 - **Hard:** 30
 
@@ -396,6 +396,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0173-binary-search-tree-iterator/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0232-implement-queue-using-stacks/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0295-find-median-from-data-stream/) | Hard |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
 | [1477-product-of-the-last-k-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1477-product-of-the-last-k-numbers/) | Medium |
@@ -862,6 +863,7 @@ Collection of LeetCode questions to ace the coding interview!
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0232-implement-queue-using-stacks/) | Easy |
 | [0954-maximum-sum-circular-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0954-maximum-sum-circular-subarray/) | Medium |
 
 ## Quicksort
@@ -982,6 +984,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0144-binary-tree-preorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0173-binary-search-tree-iterator/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0232-implement-queue-using-stacks/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0654-maximum-binary-tree/) | Medium |
 | [0735-asteroid-collision](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0735-asteroid-collision/) | Medium |
 | [0775-n-ary-tree-preorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0775-n-ary-tree-preorder-traversal/) | Easy |
