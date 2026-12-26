@@ -2218,5 +2218,15 @@
             "Depth-First Search",
             "Breadth-First Search"
         ]
+    },
+    "toggle-light-bulbs": {
+        "questionId": "4212",
+        "difficulty": "Easy",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "Sorting",
+            "Simulation"
+        ]
     }
 }

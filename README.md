@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 239
-- **Easy:** 74
+- **Total Problems:** 240
+- **Easy:** 75
 - **Medium:** 135
 - **Hard:** 30
 
@@ -151,6 +151,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |
+| [4212-toggle-light-bulbs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4212-toggle-light-bulbs/) | Easy |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4230-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4284-smallest-stable-index-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4284-smallest-stable-index-i/) | Easy |
@@ -602,6 +603,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4087-maximum-substrings-with-distinct-start](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4087-maximum-substrings-with-distinct-start/) | Medium |
 | [4107-find-missing-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4107-find-missing-elements/) | Easy |
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
+| [4212-toggle-light-bulbs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4212-toggle-light-bulbs/) | Easy |
 
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -918,6 +920,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3347-distribute-elements-into-two-arrays-i/) | Easy |
 | [3625-stone-removal-game](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3625-stone-removal-game/) | Easy |
 | [3811-reverse-degree-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3811-reverse-degree-of-a-string/) | Easy |
+| [4212-toggle-light-bulbs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4212-toggle-light-bulbs/) | Easy |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 
 ## Sliding Window
@@ -964,6 +967,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4078-maximum-alternating-sum-of-squares](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4078-maximum-alternating-sum-of-squares/) | Medium |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4101-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4107-find-missing-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4107-find-missing-elements/) | Easy |
+| [4212-toggle-light-bulbs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4212-toggle-light-bulbs/) | Easy |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
 | [4348-maximum-total-sum-of-k-selected-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4348-maximum-total-sum-of-k-selected-elements/) | Medium |
