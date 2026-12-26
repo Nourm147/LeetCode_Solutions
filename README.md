@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 240
+- **Total Problems:** 241
 - **Easy:** 75
-- **Medium:** 135
+- **Medium:** 136
 - **Hard:** 30
 
 ---

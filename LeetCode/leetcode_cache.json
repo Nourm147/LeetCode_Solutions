@@ -2228,5 +2228,10 @@
             "Sorting",
             "Simulation"
         ]
+    },
+    "minimum-cost-to-make-all-array-elements-equal": {
+        "questionId": "4437",
+        "difficulty": "Medium",
+        "topics": []
     }
 }
