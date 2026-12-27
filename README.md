@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 242
-- **Easy:** 76
+- **Total Problems:** 243
+- **Easy:** 77
 - **Medium:** 136
 - **Hard:** 30
 
@@ -730,6 +730,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4139-minimum-absolute-distance-between-mirror-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4139-minimum-absolute-distance-between-mirror-pairs/) | Medium |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4245-count-commas-in-range](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4245-count-commas-in-range/) | Easy |
+| [4275-traffic-signal-color](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4275-traffic-signal-color/) | Easy |
 | [4369-even-number-of-knight-moves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4369-even-number-of-knight-moves/) | Easy |
 
 ## Matrix
@@ -924,6 +925,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3811-reverse-degree-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3811-reverse-degree-of-a-string/) | Easy |
 | [4212-toggle-light-bulbs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4212-toggle-light-bulbs/) | Easy |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
+| [4275-traffic-signal-color](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4275-traffic-signal-color/) | Easy |
 
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -1043,6 +1045,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4087-maximum-substrings-with-distinct-start](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4087-maximum-substrings-with-distinct-start/) | Medium |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4220-minimum-operations-to-sort-a-string/) | Medium |
 | [4264-first-matching-character-from-both-ends](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4264-first-matching-character-from-both-ends/) | Easy |
+| [4275-traffic-signal-color](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4275-traffic-signal-color/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
 | [4346-subsequence-after-one-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4346-subsequence-after-one-replacement/) | Medium |
 
