@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 243
+- **Total Problems:** 244
 - **Easy:** 77
-- **Medium:** 136
+- **Medium:** 137
 - **Hard:** 30
 
 ---
@@ -156,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4242-sum-of-gcd-of-formed-pairs/) | Medium |
 | [4284-smallest-stable-index-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4284-smallest-stable-index-i/) | Easy |
 | [4285-smallest-stable-index-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4285-smallest-stable-index-ii/) | Medium |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4330-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4348-maximum-total-sum-of-k-selected-elements](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4348-maximum-total-sum-of-k-selected-elements/) | Medium |
 | [4369-even-number-of-knight-moves](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4369-even-number-of-knight-moves/) | Easy |
 
@@ -837,6 +838,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
 | [4284-smallest-stable-index-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/4284-smallest-stable-index-i/) | Easy |
 | [4285-smallest-stable-index-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4285-smallest-stable-index-ii/) | Medium |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4330-minimum-lights-to-illuminate-a-road/) | Medium |
 
 ## Primality Test
 | Problem Name | Difficulty |

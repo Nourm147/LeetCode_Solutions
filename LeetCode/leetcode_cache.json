@@ -2251,5 +2251,13 @@
             "String",
             "Simulation"
         ]
+    },
+    "minimum-lights-to-illuminate-a-road": {
+        "questionId": "4330",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Prefix Sum"
+        ]
     }
 }
