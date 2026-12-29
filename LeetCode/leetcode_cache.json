@@ -2259,5 +2259,17 @@
             "Array",
             "Prefix Sum"
         ]
+    },
+    "maximum-profit-from-valid-topological-order-in-dag": {
+        "questionId": "3826",
+        "difficulty": "Hard",
+        "topics": [
+            "Array",
+            "Dynamic Programming",
+            "Bit Manipulation",
+            "Graph Theory",
+            "Topological Sort",
+            "Bitmask"
+        ]
     }
 }

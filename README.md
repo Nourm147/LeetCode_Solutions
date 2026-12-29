@@ -5,10 +5,10 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 244
+- **Total Problems:** 245
 - **Easy:** 77
 - **Medium:** 137
-- **Hard:** 30
+- **Hard:** 31
 
 ---
 
@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3799-unique-3-digit-even-numbers](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/3799-unique-3-digit-even-numbers/) | Easy |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3824-number-of-unique-xor-triplets-i/) | Medium |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
 | [3993-transform-binary-string-using-subsequence-sort](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3993-transform-binary-string-using-subsequence-sort/) | Medium |
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4033-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
@@ -255,8 +256,14 @@ Collection of LeetCode questions to ace the coding interview!
 | [2478-longest-nice-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2478-longest-nice-subarray/) | Medium |
 | [2754-maximum-strength-of-a-group](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2754-maximum-strength-of-a-group/) | Medium |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3824-number-of-unique-xor-triplets-i/) | Medium |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [4033-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4033-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 | [4205-minimum-xor-path-in-a-grid](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4205-minimum-xor-path-in-a-grid/) | Medium |
+
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
@@ -476,6 +483,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3562-maximum-score-of-non-overlapping-intervals/) | Hard |
 | [3608-find-the-number-of-subsequences-with-equal-gcd](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3608-find-the-number-of-subsequences-with-equal-gcd/) | Hard |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3765-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [4196-maximum-pulse-value-after-one-subarray-rotation](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4196-maximum-pulse-value-after-one-subarray-rotation/) | Medium |
@@ -528,6 +536,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2582-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [3561-remove-methods-from-project](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/3561-remove-methods-from-project/) | Medium |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
 
 ## Greatest Common Divisor
@@ -1060,6 +1069,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0207-course-schedule/) | Medium |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3826-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3919-network-recovery-pathways](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/3919-network-recovery-pathways/) | Hard |
 
 ## Tournament Sort
