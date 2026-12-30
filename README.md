@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 245
-- **Easy:** 77
+- **Total Problems:** 246
+- **Easy:** 78
 - **Medium:** 137
 - **Hard:** 31
 
@@ -106,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2103-find-all-groups-of-farmland](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2103-find-all-groups-of-farmland/) | Medium |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2106-find-greatest-common-divisor-of-array/) | Easy |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2163-kth-distinct-string-in-an-array/) | Easy |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2193-count-fertile-pyramids-in-a-land/) | Hard |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2210-find-target-indices-after-sorting-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2210-find-target-indices-after-sorting-array/) | Easy |
@@ -343,6 +344,7 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0169-majority-element/) | Easy |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2163-kth-distinct-string-in-an-array/) | Easy |
 | [4282-sort-vowels-by-frequency](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/4282-sort-vowels-by-frequency/) | Medium |
 
 ## Counting Sort
@@ -598,6 +600,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1256-rank-transform-of-an-array/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2163-kth-distinct-string-in-an-array/) | Easy |
 | [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |
 | [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
 | [2393-match-substring-after-replacement](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2393-match-substring-after-replacement/) | Hard |
@@ -1040,6 +1043,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2099-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2163-kth-distinct-string-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2163-kth-distinct-string-in-an-array/) | Easy |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2184-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2243-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |

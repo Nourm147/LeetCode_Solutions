@@ -2271,5 +2271,15 @@
             "Topological Sort",
             "Bitmask"
         ]
+    },
+    "kth-distinct-string-in-an-array": {
+        "questionId": "2163",
+        "difficulty": "Easy",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "String",
+            "Counting"
+        ]
     }
 }
