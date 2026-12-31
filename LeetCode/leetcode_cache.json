@@ -2281,5 +2281,12 @@
             "String",
             "Counting"
         ]
+    },
+    "find-center-of-star-graph": {
+        "questionId": "1916",
+        "difficulty": "Easy",
+        "topics": [
+            "Graph Theory"
+        ]
     }
 }

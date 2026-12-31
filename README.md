@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 246
-- **Easy:** 78
+- **Total Problems:** 247
+- **Easy:** 79
 - **Medium:** 137
 - **Hard:** 31
 
@@ -534,6 +534,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0133-clone-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0207-course-schedule/) | Medium |
 | [0871-keys-and-rooms](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0871-keys-and-rooms/) | Medium |
+| [1916-find-center-of-star-graph](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1916-find-center-of-star-graph/) | Easy |
 | [2040-minimum-cost-to-reach-destination-in-time](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2040-minimum-cost-to-reach-destination-in-time/) | Hard |
 | [2206-detonate-the-maximum-bombs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2206-detonate-the-maximum-bombs/) | Medium |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2582-minimum-score-of-a-path-between-two-cities/) | Medium |
