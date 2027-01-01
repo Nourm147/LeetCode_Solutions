@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 247
-- **Easy:** 79
+- **Total Problems:** 248
+- **Easy:** 80
 - **Medium:** 137
 - **Hard:** 31
 
@@ -191,6 +191,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0069-sqrtx](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0069-sqrtx/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0209-minimum-size-subarray-sum/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0240-search-a-2d-matrix-ii/) | Medium |
+| [0278-first-bad-version](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0278-first-bad-version/) | Easy |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0315-count-of-smaller-numbers-after-self/) | Hard |
 | [0493-reverse-pairs](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0493-reverse-pairs/) | Hard |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0718-maximum-length-of-repeated-subarray/) | Medium |
@@ -639,6 +640,11 @@ Collection of LeetCode questions to ace the coding interview!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1307-ugly-number-iii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1307-ugly-number-iii/) | Medium |
+
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/0278-first-bad-version/) | Easy |
 
 ## Iterator
 | Problem Name | Difficulty |

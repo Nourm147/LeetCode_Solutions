@@ -2288,5 +2288,13 @@
         "topics": [
             "Graph Theory"
         ]
+    },
+    "first-bad-version": {
+        "questionId": "0278",
+        "difficulty": "Easy",
+        "topics": [
+            "Binary Search",
+            "Interactive"
+        ]
     }
 }
