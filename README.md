@@ -5,9 +5,9 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 248
+- **Total Problems:** 249
 - **Easy:** 80
-- **Medium:** 137
+- **Medium:** 138
 - **Hard:** 31
 
 ---
@@ -48,6 +48,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0056-merge-intervals](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0056-merge-intervals/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0064-minimum-path-sum/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0075-sort-colors/) | Medium |
 | [0078-subsets](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0078-subsets/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0084-largest-rectangle-in-histogram/) | Hard |
@@ -590,6 +591,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0017-letter-combinations-of-a-phone-number/) | Medium |
 | [0036-valid-sudoku](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0041-first-missing-positive/) | Hard |
+| [0073-set-matrix-zeroes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0073-set-matrix-zeroes/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/0076-minimum-window-substring/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -760,6 +762,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0048-rotate-image/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0064-minimum-path-sum/) | Medium |
+| [0073-set-matrix-zeroes](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0073-set-matrix-zeroes/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0240-search-a-2d-matrix-ii/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0417-pacific-atlantic-water-flow/) | Medium |
 | [0772-construct-quad-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0772-construct-quad-tree/) | Medium |

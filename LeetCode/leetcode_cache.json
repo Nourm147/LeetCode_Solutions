@@ -2296,5 +2296,14 @@
             "Binary Search",
             "Interactive"
         ]
+    },
+    "set-matrix-zeroes": {
+        "questionId": "0073",
+        "difficulty": "Medium",
+        "topics": [
+            "Array",
+            "Hash Table",
+            "Matrix"
+        ]
     }
 }
