@@ -2305,5 +2305,13 @@
             "Hash Table",
             "Matrix"
         ]
+    },
+    "second-largest-digit-in-a-string": {
+        "questionId": "1904",
+        "difficulty": "Easy",
+        "topics": [
+            "Hash Table",
+            "String"
+        ]
     }
 }

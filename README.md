@@ -5,8 +5,8 @@ Collection of LeetCode questions to ace the coding interview!
 # LeetCode Topics
 
 ## Statistics
-- **Total Problems:** 249
-- **Easy:** 80
+- **Total Problems:** 250
+- **Easy:** 81
 - **Medium:** 138
 - **Hard:** 31
 
@@ -604,6 +604,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [0925-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/0925-construct-binary-tree-from-preorder-and-postorder-traversal/) | Medium |
 | [1256-rank-transform-of-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1256-rank-transform-of-an-array/) | Easy |
 | [1387-find-elements-in-a-contaminated-binary-tree](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1387-find-elements-in-a-contaminated-binary-tree/) | Medium |
+| [1904-second-largest-digit-in-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1904-second-largest-digit-in-a-string/) | Easy |
 | [2163-kth-distinct-string-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2163-kth-distinct-string-in-an-array/) | Easy |
 | [2340-total-appeal-of-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Hard/2340-total-appeal-of-a-string/) | Hard |
 | [2388-replace-elements-in-an-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2388-replace-elements-in-an-array/) | Medium |
@@ -1049,6 +1050,7 @@ Collection of LeetCode questions to ace the coding interview!
 | [1208-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1208-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1250-longest-common-subsequence](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/1250-longest-common-subsequence/) | Medium |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1737-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1904-second-largest-digit-in-a-string](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1904-second-largest-digit-in-a-string/) | Easy |
 | [1954-replace-all-digits-with-characters](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/1954-replace-all-digits-with-characters/) | Easy |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Easy/2093-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2095-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nourm147/LeetCode_Solutions/tree/main/Medium/2095-minimum-number-of-swaps-to-make-the-string-balanced/) | Medium |
